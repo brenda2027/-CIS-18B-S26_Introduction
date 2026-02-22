@@ -1,4 +1,4 @@
 # -CIS-18B-S26_Introduction
-Brenda Aguilar 
-John O'Connor
-32592
+Name: Brenda Aguilar  
+Instructor: John O'Connor  
+Section: 32592
